@@ -1,0 +1,9 @@
+apple
+banana
+orange
+kiwi
+<<<<<<< HEAD
+=======
+strawbery
+ananas
+>>>>>>> cfe886ae614ee2f792e0e2b980889dfc72d9685a
